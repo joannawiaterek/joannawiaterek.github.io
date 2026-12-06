@@ -13,6 +13,13 @@
 #   link:     optional. Use it instead of "slug" if the post lives somewhere else (for example Substack).
 
 ---
+slug: rethinking-ai-middle-powers-poland
+title: Rethinking  “AI Middle Powers”: The Case of Poland
+summary: A note on how the “AI Middle Powers” label neglects national AI capacity and recommendations for the 2027 High-Level AI Summit in Warsaw.
+date: 2026-12-06
+tags: AI
+
+---
 slug: vatican-ai-rfi
 title: Vatican Request for Information on the State of AI
 summary: Thoughts on how the Vatican could overcome information asymmetry and keep pace with AI's rapid development.
