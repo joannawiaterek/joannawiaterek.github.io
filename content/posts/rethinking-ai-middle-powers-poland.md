@@ -51,6 +51,10 @@ tags: AI
 
 <p>That same month, the <a href="https://www.gov.pl/web/kribsi">Commission for the Development and Safety of Artificial Intelligence</a> (KRiBSI) had its first session. It is a centralised new body responsible for implementing the EU AI Act in Poland, although its operations remain managed by the Ministry of Digital Affairs.</p>
 
+<h3>Rhetoric vs Capacity</h3>
+
+<p>These are novel movements and they hint at a government waking up to the AI-moment. However, there remains a significant gap between the rhetoric of Poland and its capacity to deliver. For example, in an online poll of 800 adults for <a href="https://www.rp.pl/spoleczenstwo/art45246111-sondaz-wyrazna-wiekszosc-polakow-obawia-sie-sztucznej-inteligencji">Rzeczpospolita</a> (September 2026), 58.5% said AI is a threat to humanity, rising to 65% among 25–34-year-olds. However, despite these fears, Poland lacks the governmental teams focused on, e.g. economic AI transformation (see the <a href="https://www.gov.uk/government/publications/introducing-the-ai-economics-institute/introducing-the-ai-economics-institute">UK AI Economics Institute</a>), and its Polish AI Safety Institute (<a href="https://www.science.nask.pl/en/research-areas/1415">hosted at NASK</a>, a national research centre) is still rather small and with a constrained budget. On top of that, Poland’s AI policy research ecosystem is nascent and incomparable in capacity and resources to hubs like Brussels, London, or even Paris. This means there are actually very few people thinking full-time about what strategies Poland should take to build resilience against AI risks.</p>
+
 <h3>Upcoming High-Level AI Summit in Warsaw</h3>
 
 <p>International leverage will not be built through more declarations; it requires confident action and deliberate investment of significant resources into building domestic strength. I think the Warsaw AI Summit needs to expand by a safety and resilience pillar. Here are some questions worth asking when planning:</p>
