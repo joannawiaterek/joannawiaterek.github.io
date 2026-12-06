@@ -68,3 +68,5 @@ tags: AI
 </ol>
 
 <p>Overall, I would love to see top AI talent, in policy or engineering, come back and work on the national-level strategies for AI transition. Defining strategies that are both informed by national interests and grounded in understanding state-of-the-art AI can create positive spillovers on international AI governance. Sovereign resilience may give countries leverage over the frontier AI talks even if they aren't developing it.</p>
+
+<p><em>Thank you to Sumaya Nur Adan and Paweł Świątkowski for conversations and feedback.</em></p>
