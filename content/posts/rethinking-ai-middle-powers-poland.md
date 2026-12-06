@@ -37,7 +37,7 @@ tags: AI
 <p>In November, following the informal European Political Community Summit in Dublin, Prime Minister Tusk <a href="https://www.youtube.com/watch?v=johe9JOIz_c">declared</a> that falling behind the US and China poses severe security risks for Poland and Europe. He argued that while the ideal path is a global agreement to cap AI development at safe levels, Europe cannot expect to have a seat at the bargaining table without building comparable technological power and strategic autonomy first.</p>
 
 <figure>
-  <img src="/assets/images/tusk-statement-1.png" alt="Screenshot of Prime Minister Tusk's statement on a global limit on AI development" style="max-width:100%;">
+  <img src="/assets/images/tusk-statement-1.png" alt="Screenshot of Prime Minister Tusk's statement on a global limit on AI development" style="width: 60%; max-width: 100%; display: block; margin: 0 auto;">
 </figure>
 <p style="text-align: center;"><em>English translation: "Our goal is a global decision that would limit the development of AI to a safe level, just like in the case of nuclear weapons.”</em></p>
 
