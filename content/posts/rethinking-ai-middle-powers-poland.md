@@ -35,12 +35,12 @@ tags: AI
 
 <p>Poland was one of the initiating countries of the <a href="https://www.elysee.fr/en/emmanuel-macron/2026/12/02/europe-launches-efai-a-landmark-public-private-venture-to-pioneer-sovereign-ai-research">European Future AI Initiative</a> (EFAI) which launched on 2nd December 2026. It’s a public-private venture pooling national and European computing power, data and expertise to create a world-class research lab and a digital infrastructure consortium. However, its initial seed commitment is only EUR800M over the next five years from founding private partners, and up to 100M GPU hours per year, over the next five years, coming from the participating countries.</p>
 
-<p>In November, following the informal European Political Community Summit in Dublin, Prime Minister Tusk <a href="https://www.youtube.com/watch?v=johe9JOIz_c">declared</a> that falling behind the US and China poses severe security risks for Poland and Europe. He argued that while the ideal path is a global agreement to cap AI development at safe levels, Europe cannot expect to have a seat at the bargaining table without building comparable technological power and strategic autonomy first.<br>
-<em>English translation: "Our goal is a global decision that would limit the development of AI to a safe level, just like in the case of nuclear weapons.”</em></p>
+<p>In November, following the informal European Political Community Summit in Dublin, Prime Minister Tusk <a href="https://www.youtube.com/watch?v=johe9JOIz_c">declared</a> that falling behind the US and China poses severe security risks for Poland and Europe. He argued that while the ideal path is a global agreement to cap AI development at safe levels, Europe cannot expect to have a seat at the bargaining table without building comparable technological power and strategic autonomy first.</p>
 
 <figure>
   <img src="/assets/images/tusk-statement-1.png" alt="Screenshot of Prime Minister Tusk's statement on a global limit on AI development" style="max-width:100%;">
 </figure>
+<p style="text-align: center;"><em>English translation: "Our goal is a global decision that would limit the development of AI to a safe level, just like in the case of nuclear weapons.”</em></p>
 
 <p>A week later, PM Tusk <a href="https://www.gov.pl/web/premier/premier-zaprasza-na-warszawski-szczyt-wysokiego-szczebla-w-sprawie-ai">announced</a> a High-Level AI Summit in Warsaw (planned for early 2027). This was motivated by a letter from fifty-nine scientists and business representatives from across the European Union, calling for concrete cooperation plans on building the region’s technological future. The Summit’s aim is to move beyond non-binding diplomatic declarations and coordinate actionable European measures for technological sovereignty. See the Polish version here:</p>
 
